@@ -1,6 +1,7 @@
-import Image from "next/image";
+import thumbnail from "@/assets/image.png";
 import Link from "next/link";
 import Reveal from "@/components/ui/Reveal";
+import { HeroVideoDialog } from "../ui/HeroVideoDialog";
 
 const HeroSection = () => {
   return (
@@ -38,14 +39,11 @@ const HeroSection = () => {
       {/* hero mockup */}
       <Reveal>
         <div className="relative mx-auto mt-20 max-w-6xl overflow-hidden rounded-2xl border border-white/10 shadow-glow">
-          <Image
-            src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/63fe2476-0344-437c-8a76-061567c16d68_1600w.jpg"
-            alt="dashboard"
-            width={1600}
-            height={900}
-            className="h-auto w-full object-cover"
+          <HeroVideoDialog
+            videoSrc="https://www.youtube.com/embed/XUmfEMHCP7E?si=r-Y2eMcnWkoOskQi"
+            thumbnailSrc={thumbnail.src}
+            thumbnailAlt="ADmyBRAND AI Suite Demo"
           />
-          <div className="absolute inset-0 opacity-10"></div>
         </div>
       </Reveal>
     </section>
